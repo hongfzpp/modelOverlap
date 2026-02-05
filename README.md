@@ -51,6 +51,10 @@ fig, ax = plot_venn(result, title="Model Comparison")
 fig.savefig("venn_comparison.png")
 ```
 
+## Example Output
+
+![Venn diagram example](docs/venn_example.png)
+
 ## API Reference
 
 ### `evaluate_models()`
